@@ -1,0 +1,43 @@
+Heuristics
+Common Neighbors
+Adamic-Adar
+Resource Allocation
+Katz
+Local Path
+Preferential Attachment
+Personalized PageRank
+
+
+Classical ML
+Node2Vec
+DeepWalk
+LINE
+
+
+Static GNN
+GCN
+GAT
+GraphSAGE
+
+
+Snapshot DGNN
+EvolveGCN
+GC-LSTM
+DySAT
+HTGN
+Roland
+
+
+Metrics:
+mAP ( Mean Average Precession )
+Average Precision (AP)
+Mean Reciprocal Rank (MRR)
+Hits@K K = 10, 20 , 50
+AUC
+
+Random Seed at least 10 and then averaged with confidence intervals
+
+501 - 510
+
+[0.9,0.1,0.4,0.6]
+mean +- SD

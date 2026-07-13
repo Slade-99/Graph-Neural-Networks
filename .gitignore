@@ -1,0 +1,8 @@
+Datasets/
+gnn_citation_dataset/
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
