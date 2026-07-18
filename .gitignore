@@ -1,5 +1,11 @@
 Datasets/
 gnn_citation_dataset/
+Citation_Network_Dataset/
+Evaluation_Heuristic/as733_processed.pt
+Evaluation_Heuristic/citation_data.pt
+Evaluation_Heuristic/sbm_processed.pt
+Evaluation_Heuristic/heuristic_results.csv
+Evaluation_Heuristic/results_last_snapshot.csv
 # Python cache
 __pycache__/
 *.py[cod]
